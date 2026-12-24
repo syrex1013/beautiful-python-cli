@@ -86,21 +86,43 @@ beautiful-python-cli/
 
 ## Running the Examples
 
-```bash
-python3 -m pip install -r requirements.txt
+From the repository root, create a local virtual environment to keep the example dependencies separate from system Python:
 
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+On Windows PowerShell, activate the environment with `.\.venv\Scripts\Activate.ps1` instead of `source .venv/bin/activate`.
+
+With the environment active:
+
+```bash
 # Run the comprehensive showcase
-python3 examples/showcase.py
+python examples/showcase.py
 
 # Run interactive wizard demonstration
-python3 examples/interactive_prompts.py --non-interactive
+python examples/interactive_prompts.py --non-interactive
 
 # Run multi-threaded progress demo
-python3 examples/concurrent_progress.py --workers 4
+python examples/concurrent_progress.py --workers 4
 
 # Run real-time monitoring TUI
-python3 examples/tui_layout.py --seconds 3
+python examples/tui_layout.py --seconds 3
 ```
+
+---
+
+## Running the Tests
+
+With the virtual environment active and dependencies installed, run the existing unittest suite from the repository root:
+
+```bash
+python -m unittest discover -s tests -p 'test_*.py' -v
+```
+
+The tests cover semantic styles, plain output without ANSI escape sequences, tables, and summary panels. They use in-memory output and do not require an interactive terminal.
 
 ---
 
