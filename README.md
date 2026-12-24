@@ -107,3 +107,8 @@ python3 examples/tui_layout.py --seconds 3
 ## License
 
 MIT © syrex1013
+
+[![Sponsored by GitAds](https://gitads.dev/v1/ad-serve?source=syrex1013%2Fbeautiful-python-cli%40github&report=1)](https://gitads.dev/v1/ad-track?source=syrex1013%2Fbeautiful-python-cli%40github)
+
+[![Report](https://gitads.dev/report-ad-flag.svg)](https://gitads.dev/report-ad?source=syrex1013%2Fbeautiful-python-cli%40github "Report this sponsored post")
+
