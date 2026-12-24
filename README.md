@@ -94,7 +94,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-On Windows PowerShell, activate the environment with `.\.venv\Scripts\Activate.ps1` instead of `source .venv/bin/activate`.
+On Windows PowerShell, create the environment with `py -3 -m venv .venv` (or `python -m venv .venv`), then activate it with `.\.venv\Scripts\Activate.ps1`. Install the dependencies with the same `python -m pip install -r requirements.txt` command.
 
 With the environment active:
 
