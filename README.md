@@ -1,3 +1,5 @@
+<!-- GitAds-Verify: 5A112E9FEAF9DB7A4D47EACD280C0B2B -->
+
 # beautiful-python-cli
 
 A comprehensive agent skill for crafting polished, accessible terminal user interfaces (TUIs) and CLI applications in Python using [Rich](https://github.com/Textualize/rich).
